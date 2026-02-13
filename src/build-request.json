@@ -1,0 +1,46 @@
+{
+  "kind": "build_request",
+  "title": "Update welcome screen title text",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-11",
+      "text": "Update the main page (welcome screen) title text to exactly: \"How well do you know about me ?\"",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "In main page change the title as How well do you know about me ?"
+        ]
+      },
+      "acceptanceCriteria": [
+        "On the welcome screen, the main <h1> title is exactly \"How well do you know about me ?\" (matching capitalization and spacing).",
+        "The title no longer shows the previous text \"How Well Do You Know Your Husband? 💖\".",
+        "No other welcome screen text (subtitle, button label, share link) is changed."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify any files under frontend/src/components/ui (read-only).",
+    "Do not modify files listed as immutable: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, frontend/src/components/ui."
+  ],
+  "nonGoals": [
+    "Changing quiz questions, scoring logic, results screens, Valentine prompt behavior, animations, or background music behavior."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

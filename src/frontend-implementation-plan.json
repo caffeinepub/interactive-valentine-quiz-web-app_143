@@ -1,0 +1,23 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Update welcome screen title text",
+  "requirements": [
+    {
+      "id": "REQ-11",
+      "summary": "Change the welcome screen main title text to the exact requested wording without altering any other welcome screen text.",
+      "acceptanceCriteria": [
+        "On the welcome screen, the main <h1> title is exactly \"How well do you know about me ?\" (matching capitalization and spacing).",
+        "The title no longer shows the previous text \"How Well Do You Know Your Husband? 💖\".",
+        "No other welcome screen text (subtitle, button label, share link) is changed."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/screens/WelcomeScreen.tsx",
+          "operation": "modify",
+          "description": "Update the <h1> title string from the previous text to exactly: \"How well do you know about me ?\". Ensure only the title text changes and leave subtitle/button/share-link unchanged. Do not modify any files under frontend/src/components/ui (read-only)."
+        }
+      ]
+    }
+  ]
+}

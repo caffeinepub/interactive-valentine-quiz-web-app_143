@@ -1,0 +1,20 @@
+{
+  "frontend/src/App.tsx": "Main application component managing state flow between Welcome, Quiz, Results, and Valentine screens with background music initialization and floating hearts.",
+  "frontend/src/index.css": "Global styles with romantic Valentine color palette (soft pinks, blush, beige), custom animations (float, pulse, confetti, sparkle), and OKLCH color system for light/dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration with extended romantic color tokens, custom border radius, Inter font family, and animation utilities.",
+  "frontend/src/screens/WelcomeScreen.tsx": "Landing screen with title \"How well do you know about me ?\", subtitle, start button, and copy link functionality using romantic card design.",
+  "frontend/src/screens/QuizScreen.tsx": "Quiz interface displaying one question at a time with progress bar, interactive option buttons, scoring, and answer feedback animations.",
+  "frontend/src/screens/ResultsPerfectScreen.tsx": "Perfect score (5/5) results screen with celebration message, romantic meme, date coupon, and redeem button revealing booking message.",
+  "frontend/src/screens/ResultsNotPerfectScreen.tsx": "Non-perfect score results screen with teasing message, cute meme, and Valentine prompt with Yes/No buttons.",
+  "frontend/src/screens/ValentinePromptScreen.tsx": "Interactive Valentine trick screen where No button shrinks and Yes button grows with each No click, ending with confetti celebration.",
+  "frontend/src/components/AppLayout.tsx": "Shared layout wrapper providing consistent padding, max-width container, and footer with caffeine.ai attribution.",
+  "frontend/src/components/FloatingHeartsBackground.tsx": "Background component with tiled hearts pattern and animated floating heart emojis for romantic atmosphere.",
+  "frontend/src/components/MusicToggle.tsx": "Fixed position music control button with mute/unmute toggle and volume icons.",
+  "frontend/src/components/CopyLinkButton.tsx": "Reusable button component for copying current URL to clipboard with toast confirmation feedback.",
+  "frontend/src/components/AnswerFeedbackEffects.tsx": "Animated overlay effects for correct answers (hearts/confetti) and special sparkle animations for Q4 and Q5 specific choices.",
+  "frontend/src/components/ConfettiHeartsOverlay.tsx": "Full-screen celebration overlay with falling hearts and sparkles for final Valentine \"Yes\" acceptance.",
+  "frontend/src/quiz/quizData.ts": "Quiz content data structure with 5 questions, multiple choice options, and correct answer indices.",
+  "frontend/src/quiz/useQuizController.ts": "Custom React hook managing quiz state, answer selection, scoring, feedback timing, and progression through questions.",
+  "frontend/src/hooks/useBackgroundMusic.ts": "Custom hook managing background music playback with global state, mute toggle, and autoplay-safe initialization.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file as app uses client-side logic without backend queries."
+}
